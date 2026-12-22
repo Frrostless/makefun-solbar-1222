@@ -188,6 +188,8 @@ def main():
             out.flush()
         elif kind == "done":
             return
+        # Unknown message types are ignored rather than crashing the
+        # reply loop; only hello/batch/done drive the strategy.
 
 
 if __name__ == "__main__":
