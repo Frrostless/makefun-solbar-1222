@@ -14,6 +14,10 @@ Strategy: a liquid core plus a momentum tilt.
 - Orders decided on a bar fill at the next bar's open (harness rule);
   only bars already received are ever used. No network, no clock, no
   randomness: two runs produce identical replies.
+- This variant leans harder on the tilt sleeve and uses shorter
+  lookbacks than the core-heavy sibling, so it reacts faster to a
+  momentum turn while the breadth scale still trims total exposure
+  when few symbols are in an uptrend.
 """
 
 import json
